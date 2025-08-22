@@ -1,0 +1,24 @@
+{
+    "items": [
+        {
+            "name": "Apple",
+            "quantity": "35"
+        },
+        {
+            "name": "Mountain Dew",
+            "quantity": "55"
+        },
+        {
+            "name": "Coca Cola",
+            "quantity": "52"
+        },
+        {
+            "name": "Pepsi",
+            "quantity": "21"
+        },
+        {
+            "name": "Dr Pepper",
+            "quantity": "53"
+        }
+    ]
+}
